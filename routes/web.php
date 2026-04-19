@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Route;
 // Route::get('/', [ProductController::class, 'index'])->name('home');
 
 Route::get('/', [ProductPageController::class, 'index'])->name('home');
+
 Route::get('/product-details/{id}', [ProductPageController::class, 'show'])->name('product-details');
 Route::post('/add-to-cart/{id}', [AddToCartController::class, 'store'])->name('add-to-cart');
 
